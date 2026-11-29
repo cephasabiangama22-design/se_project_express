@@ -61,6 +61,12 @@ Nodemon is used during development to automatically restart the server when chan
 ESLint and Prettier are used to help maintain consistent formatting and JavaScript coding standards throughout the project.
 The project uses the Airbnb ESLint configuration.
 
+### Domains
+
+- Frontend domain: https://wtwr.wild1.ne
+- Frontend domain: https://www.wtwr.wild1.net
+- Backend domain: https://api.wtwr.wild1.net/
+
 - ## Final Project Deployment Link
 
 [GitHub Repository](https://github.com/cephasabiangama22-design/se_project_express.git)
