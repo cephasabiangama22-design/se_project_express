@@ -63,7 +63,7 @@ The project uses the Airbnb ESLint configuration.
 
 ### Domains
 
-- Frontend domain: https://wtwr.wild1.ne
+- Frontend domain: https://wtwr.wild1.net
 - Frontend domain: https://www.wtwr.wild1.net
 - Backend domain: https://api.wtwr.wild1.net/
 
